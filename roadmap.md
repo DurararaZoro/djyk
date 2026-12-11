@@ -1,1 +1,9 @@
-IyBESiBNQU5BTCB3ZWJzaXRlCi0gW3hdIEJ1aWxkIGFsbCBlaWdodCBzZWN0aW9ucyB3aXRoIGNpbmVtYXRpYyBkYXJrIGVkaXRvcmlhbCBzdHlsaW5nLgotIFt4XSBBZGQgbmF2aWdhdGlvbiwgZ2VucmUgZXhwbG9yYXRpb24sIGV2ZW50IGV4cGxvcmF0aW9uLCBnYWxsZXJ5IHZpZXdlciwgYW5kIGJvb2tpbmcgY29udHJvbHMuCi0gW3hdIFZlcmlmeSBkZXNrdG9wL21vYmlsZSwgaW50ZXJhY3Rpb25zLCB0ZXN0cywgYW5kIGNsZWFuIGJ1aWxkIHNpZ25hbHMuCi0gWyBdIFJlcGxhY2UgY29uY2VwdCBpbWFnZXJ5IHdpdGggY2xpZW50IHBob3RvcyAod2FpdGluZyBmb3IgdXBsb2FkKS4KLSBbIF0gQWN0aXZhdGUgcGhvbmUsIGVtYWlsLCBhbmQgSW5zdGFncmFtIGxpbmtzICh3YWl0aW5nIGZvciBjb250YWN0IGRldGFpbHMpLgotIFsgXSBEZWxpdmVyIHRvIHJlcXVlc3RlZCBleGlzdGluZyBHaXRIdWIgcmVwb3NpdG9yeSAocmVxdWlyZXMgdXNlci1jb250cm9sbGVkIGNvbm5lY3Rpb24vZXhwb3J0OyBubyBwdXNoIGF1dGhvcml6ZWQpLgo=
+# DJ MANAL website
+- [x] Configure Vercel deployment (tests and preview verified).
+- [ ] Restore correctly encoded GitHub files and deliver the Vercel fix.
+- [x] Build all eight sections with cinematic dark editorial styling.
+- [x] Add navigation, genre exploration, event exploration, gallery viewer, and booking controls.
+- [x] Verify desktop/mobile, interactions, tests, and clean build signals.
+- [ ] Replace concept imagery with client photos (waiting for upload).
+- [ ] Activate phone, email, and Instagram links (waiting for contact details).
+- [x] Deliver to existing GitHub repository github.com/DurararaZoro/djyk (pushed via connector).

@@ -1,1 +1,39 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBhcnRpc3QsIGdlbnJlcywgdmVudWVzLCBldmVudHMgfSBmcm9tICIuL2FydGlzdC1jb250ZW50IjsKZGVzY3JpYmUoIkNsaWVudC1wcm92aWRlZCBhcnRpc3QgZmFjdHMiLCAoKSA9PiB7CiAgaXQoImluY2x1ZGVzIGV4YWN0bHkgdGhlIHRlbiBzdXBwbGllZCBnZW5yZXMiLCAoKSA9PiB7CiAgICBleHBlY3QoZ2VucmVzKS50b0VxdWFsKFsKICAgICAgIkJvbGx5d29vZCIsCiAgICAgICJDb21tZXJjaWFsIiwKICAgICAgIlB1bmphYmkiLAogICAgICAiTWFyYXRoaSIsCiAgICAgICJFRE0iLAogICAgICAiSG91c2UiLAogICAgICAiVGVjaG5vIiwKICAgICAgIkhpcC1Ib3AiLAogICAgICAiUiZCIiwKICAgICAgIlJldHJvIiwKICAgIF0pOwogIH0pOwogIGl0KCJwcmVzZXJ2ZXMgdGhlIGZvdXIgc3VwcGxpZWQgdmVudWVzIiwgKCkgPT4gewogICAgZXhwZWN0KHZlbnVlcykudG9FcXVhbChbCiAgICAgIHsgbmFtZTogIkZpc2NvIFBvb2xzaWRlIiwgbG9jYXRpb246ICJQb29sc2lkZSIgfSwKICAgICAgeyBuYW1lOiAiQWdlbnQgSmFjayIsIGxvY2F0aW9uOiAiQm9yaXZhbGkiIH0sCiAgICAgIHsgbmFtZTogIlRpbWVzIFNxdWFyZSIsIGxvY2F0aW9uOiAiTWFsYWQiIH0sCiAgICAgIHsgbmFtZTogIkZpc2NvIiwgbG9jYXRpb246ICJEYWhpc2FyIiB9LAogICAgXSk7CiAgfSk7CiAgaXQoImRvZXMgbm90IGludmVudCBtaXNzaW5nIGNvbnRhY3QgZGV0YWlscyIsICgpID0+IHsKICAgIGV4cGVjdChbYXJ0aXN0LnBob25lLCBhcnRpc3QuZW1haWwsIGFydGlzdC5pbnN0YWdyYW1dKS50b0VxdWFsKFsiIiwgIiIsICIiXSk7CiAgfSk7CiAgaXQoImluY2x1ZGVzIHRoZSBzaXggcmVxdWVzdGVkIGV2ZW50IGZvcm1hdHMiLCAoKSA9PiB7CiAgICBleHBlY3QoZXZlbnRzLm1hcCgoZXZlbnQpID0+IGV2ZW50Lm5hbWUpKS50b0VxdWFsKFsKICAgICAgIkNsdWIgTmlnaHRzIiwKICAgICAgIkZlc3RpdmFscyIsCiAgICAgICJDb2xsZWdlIEV2ZW50cyIsCiAgICAgICJXZWRkaW5ncyIsCiAgICAgICJDb3Jwb3JhdGUgRXZlbnRzIiwKICAgICAgIlByaXZhdGUgRXZlbnRzIiwKICAgIF0pOwogIH0pOwp9KTsK
+import { describe, expect, it } from "vitest";
+import { artist, genres, venues, events } from "./artist-content";
+describe("Client-provided artist facts", () => {
+  it("includes exactly the ten supplied genres", () => {
+    expect(genres).toEqual([
+      "Bollywood",
+      "Commercial",
+      "Punjabi",
+      "Marathi",
+      "EDM",
+      "House",
+      "Techno",
+      "Hip-Hop",
+      "R&B",
+      "Retro",
+    ]);
+  });
+  it("preserves the four supplied venues", () => {
+    expect(venues).toEqual([
+      { name: "Fisco Poolside", location: "Poolside" },
+      { name: "Agent Jack", location: "Borivali" },
+      { name: "Times Square", location: "Malad" },
+      { name: "Fisco", location: "Dahisar" },
+    ]);
+  });
+  it("does not invent missing contact details", () => {
+    expect([artist.phone, artist.email, artist.instagram]).toEqual(["", "", ""]);
+  });
+  it("includes the six requested event formats", () => {
+    expect(events.map((event) => event.name)).toEqual([
+      "Club Nights",
+      "Festivals",
+      "College Events",
+      "Weddings",
+      "Corporate Events",
+      "Private Events",
+    ]);
+  });
+});

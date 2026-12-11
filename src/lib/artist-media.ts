@@ -1,1 +1,21 @@
-aW1wb3J0IHBlcmZvcm1hbmNlIGZyb20gIkAvYXNzZXRzL3BlcmZvcm1hbmNlLndlYnAuYXNzZXQuanNvbiI7CmltcG9ydCBkZWNrcyBmcm9tICJAL2Fzc2V0cy9kZWNrcy53ZWJwLmFzc2V0Lmpzb24iOwppbXBvcnQgY3Jvd2QgZnJvbSAiQC9hc3NldHMvY3Jvd2Qud2VicC5hc3NldC5qc29uIjsKZXhwb3J0IGNvbnN0IG1lZGlhID0geyBwZXJmb3JtYW5jZTogcGVyZm9ybWFuY2UudXJsLCBkZWNrczogZGVja3MudXJsLCBjcm93ZDogY3Jvd2QudXJsIH07CmV4cG9ydCBjb25zdCBnYWxsZXJ5ID0gWwogIHsKICAgIHNyYzogbWVkaWEucGVyZm9ybWFuY2UsCiAgICB0aXRsZTogIkludG8gdGhlIG5pZ2h0IiwKICAgIGFsdDogIkNvbmNlcHQgaW1hZ2Ugb2YgYW4gYW5vbnltb3VzIERKIGZhY2luZyBhbiBvcmFuZ2UtbGl0IGNvbmNlcnQgY3Jvd2QiLAogIH0sCiAgewogICAgc3JjOiBtZWRpYS5kZWNrcywKICAgIHRpdGxlOiAiQXQgdGhlIGNvbnRyb2xzIiwKICAgIGFsdDogIkNvbmNlcHQgaW1hZ2Ugb2YgaGFuZHMgYXQgcHJvZmVzc2lvbmFsIERKIGVxdWlwbWVudCIsCiAgfSwKICB7CiAgICBzcmM6IG1lZGlhLmNyb3dkLAogICAgdGl0bGU6ICJDb2xsZWN0aXZlIGVuZXJneSIsCiAgICBhbHQ6ICJDb25jZXB0IGltYWdlIG9mIGEgY3Jvd2QgYmVuZWF0aCBvcmFuZ2UgY29uY2VydCBsaWdodHMiLAogIH0sCl07Cg==
+import performance from "@/assets/performance.webp.asset.json";
+import decks from "@/assets/decks.webp.asset.json";
+import crowd from "@/assets/crowd.webp.asset.json";
+export const media = { performance: performance.url, decks: decks.url, crowd: crowd.url };
+export const gallery = [
+  {
+    src: media.performance,
+    title: "Into the night",
+    alt: "Concept image of an anonymous DJ facing an orange-lit concert crowd",
+  },
+  {
+    src: media.decks,
+    title: "At the controls",
+    alt: "Concept image of hands at professional DJ equipment",
+  },
+  {
+    src: media.crowd,
+    title: "Collective energy",
+    alt: "Concept image of a crowd beneath orange concert lights",
+  },
+];

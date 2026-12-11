@@ -1,1 +1,598 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7CiAgQXJyb3dEb3duLAogIEFycm93VXAsCiAgQXJyb3dVcFJpZ2h0LAogIENoZXZyb25MZWZ0LAogIENoZXZyb25SaWdodCwKICBJbnN0YWdyYW0sCiAgTWFpbCwKICBNZW51LAogIFBob25lLAogIFBsdXMsCiAgWCwKICBEaXNjMywKfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgRGlhbG9nLCBEaWFsb2dDb250ZW50LCBEaWFsb2dEZXNjcmlwdGlvbiwgRGlhbG9nVGl0bGUgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvZGlhbG9nIjsKaW1wb3J0IHsgYXJ0aXN0LCBldmVudHMsIGdlbnJlcywgbmF2aWdhdGlvbiwgdmVudWVzIH0gZnJvbSAiQC9saWIvYXJ0aXN0LWNvbnRlbnQiOwppbXBvcnQgeyBnYWxsZXJ5LCBtZWRpYSB9IGZyb20gIkAvbGliL2FydGlzdC1tZWRpYSI7CgpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVGaWxlUm91dGUoIi8iKSh7CiAgaGVhZDogKCkgPT4gKHsKICAgIG1ldGE6IFsKICAgICAgeyB0aXRsZTogIkRKIE1BTkFMIOKAlCBCZXlvbmQgdGhlIEJlYXQgfCBPcGVuIEZvcm1hdCBESiIgfSwKICAgICAgewogICAgICAgIG5hbWU6ICJkZXNjcmlwdGlvbiIsCiAgICAgICAgY29udGVudDoKICAgICAgICAgICJFeHBsb3JlIERKIE1BTkFM4oCZcyB3b3JsZCBvZiBvcGVuLWZvcm1hdCBzb3VuZC4gQm9sbHl3b29kLCBob3VzZSwgdGVjaG5vIGFuZCBiZXlvbmQsIGZvciBjbHViIG5pZ2h0cywgd2VkZGluZ3MgYW5kIHVuZm9yZ2V0dGFibGUgZXZlbnRzLiIsCiAgICAgIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0aXRsZSIsIGNvbnRlbnQ6ICJESiBNQU5BTCDigJQgQmV5b25kIHRoZSBCZWF0IiB9LAogICAgICB7CiAgICAgICAgcHJvcGVydHk6ICJvZzpkZXNjcmlwdGlvbiIsCiAgICAgICAgY29udGVudDoKICAgICAgICAgICJPbmUgYXJ0aXN0LiBFbmRsZXNzIHNvdW5kcy4gRGlzY292ZXIgdGhlIGV4cGVyaWVuY2UgYW5kIGJvb2sgREogTUFOQUwgZm9yIHlvdXIgbmV4dCBldmVudC4iLAogICAgICB9LAogICAgICB7IHByb3BlcnR5OiAib2c6dHlwZSIsIGNvbnRlbnQ6ICJ3ZWJzaXRlIiB9LAogICAgICB7IG5hbWU6ICJ0d2l0dGVyOmNhcmQiLCBjb250ZW50OiAic3VtbWFyeV9sYXJnZV9pbWFnZSIgfSwKICAgIF0sCiAgfSksCiAgY29tcG9uZW50OiBJbmRleCwKfSk7CgpmdW5jdGlvbiBTZWN0aW9uTGFiZWwoeyBudW1iZXIsIGNoaWxkcmVuIH06IHsgbnVtYmVyOiBzdHJpbmc7IGNoaWxkcmVuOiBSZWFjdC5SZWFjdE5vZGUgfSkgewogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ic2VjdGlvbi1sYWJlbCI+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibGFiZWwtZG90IiAvPgogICAgICB7bnVtYmVyfSAvIHtjaGlsZHJlbn0KICAgIDwvZGl2PgogICk7Cn0KCmZ1bmN0aW9uIEluZGV4KCkgewogIGNvbnN0IFttZW51T3Blbiwgc2V0TWVudU9wZW5dID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFthY3RpdmVHZW5yZSwgc2V0QWN0aXZlR2VucmVdID0gdXNlU3RhdGUoIkJvbGx5d29vZCIpOwogIGNvbnN0IFthY3RpdmVFdmVudCwgc2V0QWN0aXZlRXZlbnRdID0gdXNlU3RhdGUoMCk7CiAgY29uc3QgW2FjdGl2ZVZlbnVlLCBzZXRBY3RpdmVWZW51ZV0gPSB1c2VTdGF0ZSgwKTsKICBjb25zdCBbaW1hZ2VJbmRleCwgc2V0SW1hZ2VJbmRleF0gPSB1c2VTdGF0ZTxudW1iZXIgfCBudWxsPihudWxsKTsKICBjb25zdCBbYm9va2luZ09wZW4sIHNldEJvb2tpbmdPcGVuXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBzZWxlY3RlZEltYWdlID0gaW1hZ2VJbmRleCA9PT0gbnVsbCA/IHVuZGVmaW5lZCA6IGdhbGxlcnlbaW1hZ2VJbmRleF07CiAgY29uc3Qgc2VsZWN0ZWRFdmVudCA9IGV2ZW50c1thY3RpdmVFdmVudF07CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBjb25zdCBvYnNlcnZlciA9IG5ldyBJbnRlcnNlY3Rpb25PYnNlcnZlcigKICAgICAgKGVudHJpZXMpID0+IHsKICAgICAgICBlbnRyaWVzLmZvckVhY2goKGVudHJ5KSA9PiB7CiAgICAgICAgICBpZiAoZW50cnkuaXNJbnRlcnNlY3RpbmcpIHsKICAgICAgICAgICAgZW50cnkudGFyZ2V0LmNsYXNzTGlzdC5hZGQoImlzLXZpc2libGUiKTsKICAgICAgICAgICAgb2JzZXJ2ZXIudW5vYnNlcnZlKGVudHJ5LnRhcmdldCk7CiAgICAgICAgICB9CiAgICAgICAgfSk7CiAgICAgIH0sCiAgICAgIHsgdGhyZXNob2xkOiAwLjA4IH0sCiAgICApOwogICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgiLnJldmVhbCIpLmZvckVhY2goKGVsZW1lbnQpID0+IG9ic2VydmVyLm9ic2VydmUoZWxlbWVudCkpOwogICAgcmV0dXJuICgpID0+IG9ic2VydmVyLmRpc2Nvbm5lY3QoKTsKICB9LCBbXSk7CgogIGZ1bmN0aW9uIGNoYW5nZUltYWdlKGRpcmVjdGlvbjogbnVtYmVyKSB7CiAgICBzZXRJbWFnZUluZGV4KChjdXJyZW50KSA9PgogICAgICBjdXJyZW50ID09PSBudWxsID8gMCA6IChjdXJyZW50ICsgZGlyZWN0aW9uICsgZ2FsbGVyeS5sZW5ndGgpICUgZ2FsbGVyeS5sZW5ndGgsCiAgICApOwogIH0KCiAgcmV0dXJuICgKICAgIDxtYWluPgogICAgICA8aGVhZGVyIGNsYXNzTmFtZT0ic2l0ZS1oZWFkZXIiPgogICAgICAgIDxhIGhyZWY9IiNob21lIiBjbGFzc05hbWU9IndvcmRtYXJrIiBhcmlhLWxhYmVsPSJESiBNQU5BTCBob21lIj4KICAgICAgICAgIERKIE1BTkFMPHNwYW4gY2xhc3NOYW1lPSJicmFuZC1kb3QiPi48L3NwYW4+CiAgICAgICAgPC9hPgogICAgICAgIDxuYXYgY2xhc3NOYW1lPSJkZXNrdG9wLW5hdiIgYXJpYS1sYWJlbD0iTWFpbiBuYXZpZ2F0aW9uIj4KICAgICAgICAgIHtuYXZpZ2F0aW9uLm1hcCgoaXRlbSkgPT4gKAogICAgICAgICAgICA8YSBrZXk9e2l0ZW0uaWR9IGhyZWY9e2AjJHtpdGVtLmlkfWB9PgogICAgICAgICAgICAgIHtpdGVtLmxhYmVsfQogICAgICAgICAgICA8L2E+CiAgICAgICAgICApKX0KICAgICAgICA8L25hdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaGVhZGVyLWFjdGlvbnMiPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJib29raW5nIiBhc0NoaWxkIGNsYXNzTmFtZT0iaGVhZGVyLWJvb2tpbmciPgogICAgICAgICAgICA8YSBocmVmPSIjY29udGFjdCI+CiAgICAgICAgICAgICAgQm9va2luZyA8QXJyb3dVcFJpZ2h0IC8+CiAgICAgICAgICAgIDwvYT4KICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICB2YXJpYW50PSJ0b29sIgogICAgICAgICAgICBzaXplPSJpY29uIgogICAgICAgICAgICBjbGFzc05hbWU9Im1vYmlsZS1tZW51LXRyaWdnZXIiCiAgICAgICAgICAgIGFyaWEtbGFiZWw9Ik9wZW4gbWVudSIKICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0TWVudU9wZW4odHJ1ZSl9CiAgICAgICAgICA+CiAgICAgICAgICAgIDxNZW51IC8+CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9oZWFkZXI+CgogICAgICA8c2VjdGlvbiBpZD0iaG9tZSIgY2xhc3NOYW1lPSJoZXJvIj4KICAgICAgICA8aW1nCiAgICAgICAgICBjbGFzc05hbWU9Imhlcm8taW1hZ2UiCiAgICAgICAgICBzcmM9e21lZGlhLnBlcmZvcm1hbmNlfQogICAgICAgICAgYWx0PSJDb25jZXB0IGNvbmNlcnQgaW1hZ2Ugb2YgYW4gYW5vbnltb3VzIERKIGZhY2luZyBhbiBvcmFuZ2UtbGl0IGNyb3dkOyBub3QgREogTUFOQUwiCiAgICAgICAgICBmZXRjaFByaW9yaXR5PSJoaWdoIgogICAgICAgIC8+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Imhlcm8tc2hhZGUiIC8+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Imhlcm8tdG9wbGluZSI+CiAgICAgICAgICA8c3Bhbj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJsYWJlbC1kb3QiIC8+IE9QRU4gRk9STUFUIERKCiAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICA8c3Bhbj5NVVNJQy4gRU5FUkdZLiBFWFBFUklFTkNFLjwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaGVyby10aXRsZSI+CiAgICAgICAgICA8aDE+CiAgICAgICAgICAgIEJFWU9ORAogICAgICAgICAgICA8YnIgLz4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJiZWF0LWxpbmUiPgogICAgICAgICAgICAgIFRIRSBCRUFUPHNwYW4gY2xhc3NOYW1lPSJ0aXRsZS1wZXJpb2QiPi48L3NwYW4+CiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgIDwvaDE+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Imhlcm8tdGl0bGUtc2lkZSI+Tk8gQk9VTkRBUklFUy4gSlVTVCBTT1VORC48L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Imhlcm8tYm90dG9tIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJoZXJvLWRlc2NyaXB0aW9uIj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJoZXJvLWFydGlzdCI+REogTUFOQUwg4oCUIE9QRU4gRk9STUFUIERKLjwvc3Bhbj4KICAgICAgICAgICAgPHA+CiAgICAgICAgICAgICAgQ3JlYXRpbmcgdW5mb3JnZXR0YWJsZSBtdXNpY2FsIGV4cGVyaWVuY2VzCiAgICAgICAgICAgICAgPGJyIGNsYXNzTmFtZT0iZGVza3RvcC1icmVhayIgLz4gdGhyb3VnaCByaHl0aG0sIGVuZXJneSwgYW5kIHNvdW5kLgogICAgICAgICAgICA8L3A+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJoZXJvLWN0YXMiPgogICAgICAgICAgICA8QnV0dG9uIHZhcmlhbnQ9ImJvb2tpbmciIGFzQ2hpbGQ+CiAgICAgICAgICAgICAgPGEgaHJlZj0iI2Fib3V0Ij4KICAgICAgICAgICAgICAgIEV4cGxvcmUgdGhlIGV4cGVyaWVuY2UgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0iZWRpdG9yaWFsIiBhc0NoaWxkPgogICAgICAgICAgICAgIDxhIGhyZWY9IiNjb250YWN0Ij4KICAgICAgICAgICAgICAgIEJvb2sgREogTUFOQUwgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaGVyby1mb290Ij4KICAgICAgICAgIDxhIGhyZWY9IiNhYm91dCI+CiAgICAgICAgICAgIDxBcnJvd0Rvd24gc2l6ZT17MTR9IC8+IFNDUk9MTCBUTyBESVNDT1ZFUgogICAgICAgICAgPC9hPgogICAgICAgICAgPHNwYW4+Q09OQ0VQVCBWSVNVQUwgLyBOT1QgQU4gQVJUSVNUIFBIT1RPR1JBUEg8L3NwYW4+CiAgICAgICAgICA8c3Bhbj4wMSDigJQgMDg8L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJzb3VuZC1zdHJpcCIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgIDxkaXY+CiAgICAgICAgICA8c3Bhbj5CT0xMWVdPT0Q8L3NwYW4+CiAgICAgICAgICA8UGx1cyAvPgogICAgICAgICAgPHNwYW4+SE9VU0U8L3NwYW4+CiAgICAgICAgICA8UGx1cyAvPgogICAgICAgICAgPHNwYW4+SElQLUhPUDwvc3Bhbj4KICAgICAgICAgIDxQbHVzIC8+CiAgICAgICAgICA8c3Bhbj5URUNITk88L3NwYW4+CiAgICAgICAgICA8UGx1cyAvPgogICAgICAgICAgPHNwYW4+UFVOSkFCSTwvc3Bhbj4KICAgICAgICAgIDxQbHVzIC8+CiAgICAgICAgICA8c3Bhbj5FRE08L3NwYW4+CiAgICAgICAgICA8UGx1cyAvPgogICAgICAgICAgPHNwYW4+UkVUUk88L3NwYW4+CiAgICAgICAgICA8UGx1cyAvPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KCiAgICAgIDxzZWN0aW9uIGlkPSJhYm91dCIgY2xhc3NOYW1lPSJzZWN0aW9uIGFib3V0LXNlY3Rpb24iPgogICAgICAgIDxTZWN0aW9uTGFiZWwgbnVtYmVyPSIwMiI+VEhFIEFSVElTVDwvU2VjdGlvbkxhYmVsPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJhYm91dC1ncmlkIHJldmVhbCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYWJvdXQtaW1hZ2Utd3JhcCI+CiAgICAgICAgICAgIDxpbWcKICAgICAgICAgICAgICBzcmM9e21lZGlhLmRlY2tzfQogICAgICAgICAgICAgIGFsdD0iQ29uY2VwdCBwaG90b2dyYXBoIG9mIGhhbmRzIG1peGluZyBvbiBESiBkZWNrcyIKICAgICAgICAgICAgICBsb2FkaW5nPSJsYXp5IgogICAgICAgICAgICAvPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InBob3RvLWNhcHRpb24iPklOIFRIRSBNSVggLyBDT05DRVBUIElNQUdFPC9zcGFuPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaW1hZ2UtY29ybmVyIj4KICAgICAgICAgICAgICBNPHNwYW4+4oaXPC9zcGFuPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImFib3V0LWNvcHkiPgogICAgICAgICAgICA8aDI+CiAgICAgICAgICAgICAgVEhFIEFSVElTVAogICAgICAgICAgICAgIDxiciAvPgogICAgICAgICAgICAgIEJFSElORAogICAgICAgICAgICAgIDxiciAvPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5Ij5USEUgU09VTkQuPC9zcGFuPgogICAgICAgICAgICA8L2gyPgogICAgICAgICAgICA8cCBjbGFzc05hbWU9ImxlYWQtY29weSI+RGlmZmVyZW50IHNvdW5kcy4gT25lIHVubWlzdGFrYWJsZSBlbmVyZ3kuPC9wPgogICAgICAgICAgICA8cD4KICAgICAgICAgICAgICBESiBNQU5BTCBicmluZ3MgYW4gb3Blbi1mb3JtYXQgYXBwcm9hY2ggdG8gZXZlcnkgcm9vbSDigJQgY29ubmVjdGluZyBnZW5yZXMsIHJlYWRpbmcgdGhlCiAgICAgICAgICAgICAgY3Jvd2QsIGFuZCBmaW5kaW5nIHRoZSByaHl0aG0gdGhhdCBicmluZ3MgZXZlcnlvbmUgdG9nZXRoZXIuCiAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPHA+CiAgICAgICAgICAgICAgRnJvbSBCb2xseXdvb2QgYW50aGVtcyB0byB1bmRlcmdyb3VuZCBlbGVjdHJvbmljIHNvdW5kcywgZXZlcnkgc2V0IG1vdmVzIHdpdGggdGhlCiAgICAgICAgICAgICAgbW9tZW50LiBObyBib3VuZGFyaWVzLiBObyBzaW5nbGUgbGFuZS4gSnVzdCBhIGNvbm5lY3Rpb24gYmV0d2VlbiBtdXNpYyBhbmQgcGVvcGxlLgogICAgICAgICAgICA8L3A+CiAgICAgICAgICAgIDxhIGNsYXNzTmFtZT0idGV4dC1saW5rIiBocmVmPSIjZ2VucmVzIj4KICAgICAgICAgICAgICBESVNDT1ZFUiBUSEUgU09VTkQgPEFycm93VXBSaWdodCBzaXplPXsxN30gLz4KICAgICAgICAgICAgPC9hPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYWJvdXQtc2lnbmF0dXJlIj4KICAgICAgICAgICAgICBESiBNQU5BTDxzcGFuPk9QRU4gRk9STUFULiBGVUxMIEVORVJHWS48L3NwYW4+CiAgICAgICAgICAgICAgPERpc2MzIC8+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIDxzZWN0aW9uIGlkPSJnZW5yZXMiIGNsYXNzTmFtZT0ic2VjdGlvbiBnZW5yZXMtc2VjdGlvbiI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNlY3Rpb24tdG9wIj4KICAgICAgICAgIDxTZWN0aW9uTGFiZWwgbnVtYmVyPSIwMyI+VEhFIFNPVU5EPC9TZWN0aW9uTGFiZWw+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InNtYWxsLW5vdGUiPk5PIFNJTkdMRSBHRU5SRS4gTk8gTElNSVRTLjwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8aDIgY2xhc3NOYW1lPSJyZXZlYWwiPgogICAgICAgICAgT05FIEFSVElTVC4KICAgICAgICAgIDxiciAvPgogICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXByaW1hcnkiPkVORExFU1MgU09VTkRTLjwvc3Bhbj4KICAgICAgICA8L2gyPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJnZW5yZS1zdGFnZSByZXZlYWwiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImdlbnJlLWxpc3QiPgogICAgICAgICAgICB7Z2VucmVzLm1hcCgoZ2VucmUsIGluZGV4KSA9PiAoCiAgICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgICAgdmFyaWFudD0idG9vbCIKICAgICAgICAgICAgICAgIGtleT17Z2VucmV9CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2BnZW5yZS1pdGVtICR7YWN0aXZlR2VucmUgPT09IGdlbnJlID8gInNlbGVjdGVkIiA6ICIifWB9CiAgICAgICAgICAgICAgICBvbk1vdXNlRW50ZXI9eygpID0+IHNldEFjdGl2ZUdlbnJlKGdlbnJlKX0KICAgICAgICAgICAgICAgIG9uRm9jdXM9eygpID0+IHNldEFjdGl2ZUdlbnJlKGdlbnJlKX0KICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldEFjdGl2ZUdlbnJlKGdlbnJlKX0KICAgICAgICAgICAgICAgIGFyaWEtcHJlc3NlZD17YWN0aXZlR2VucmUgPT09IGdlbnJlfQogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIDxzdXA+e1N0cmluZyhpbmRleCArIDEpLnBhZFN0YXJ0KDIsICIwIil9PC9zdXA+CiAgICAgICAgICAgICAgICB7Z2VucmV9CiAgICAgICAgICAgICAgICA8QXJyb3dVcFJpZ2h0IC8+CiAgICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ2VucmUtdmlzdWFsIiBhcmlhLWhpZGRlbj0idHJ1ZSI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyZWNvcmQiPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyZWNvcmQtbGFiZWwiPgogICAgICAgICAgICAgICAgPERpc2MzIC8+CiAgICAgICAgICAgICAgICA8c3Bhbj5ESiBNQU5BTDwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzdHJvbmc+e2FjdGl2ZUdlbnJlfTwvc3Ryb25nPgogICAgICAgICAgICAgICAgPHNtYWxsPk9QRU4gRk9STUFUIFNFTEVDVFM8L3NtYWxsPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJyZWNvcmQtY2FwdGlvbiI+VEhFIFNPVU5EIEhBUyBOTyBCT1JERVJTLjwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CgogICAgICA8c2VjdGlvbiBpZD0iZXhwZXJpZW5jZSIgY2xhc3NOYW1lPSJzZWN0aW9uIGV4cGVyaWVuY2Utc2VjdGlvbiI+CiAgICAgICAgPFNlY3Rpb25MYWJlbCBudW1iZXI9IjA0Ij5WRU5VRSBFWFBFUklFTkNFPC9TZWN0aW9uTGFiZWw+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImV4cGVyaWVuY2UtaGVhZGluZyByZXZlYWwiPgogICAgICAgICAgPGgyPgogICAgICAgICAgICBUSEUgUExBQ0VTLgogICAgICAgICAgICA8YnIgLz4KICAgICAgICAgICAgVEhFIEVORVJHWS4KICAgICAgICAgICAgPGJyIC8+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5Ij5USEUgTUVNT1JJRVMuPC9zcGFuPgogICAgICAgICAgPC9oMj4KICAgICAgICAgIDxwPgogICAgICAgICAgICBEaWZmZXJlbnQgcm9vbXMuCiAgICAgICAgICAgIDxiciAvPgogICAgICAgICAgICBUaGUgc2FtZSBsb3ZlIGZvciB0aGUgbXVzaWMuCiAgICAgICAgICA8L3A+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InZlbnVlLWdyaWQgcmV2ZWFsIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ2ZW51ZS1pbWFnZSI+CiAgICAgICAgICAgIDxpbWcKICAgICAgICAgICAgICBzcmM9e2FjdGl2ZVZlbnVlICUgMiA9PT0gMCA/IG1lZGlhLmNyb3dkIDogbWVkaWEucGVyZm9ybWFuY2V9CiAgICAgICAgICAgICAgYWx0PSJOaWdodGxpZmUgY29uY2VwdCBpbWFnZSwgbm90IGEgcGhvdG9ncmFwaCBvZiB0aGUgbGlzdGVkIHZlbnVlIgogICAgICAgICAgICAgIGxvYWRpbmc9ImxhenkiCiAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0icGhvdG8tY2FwdGlvbiI+TklHSFRMSUZFIENPTkNFUFQgLyBOT1QgVkVOVUUgUEhPVE9HUkFQSFk8L3NwYW4+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idmVudWUtaW1hZ2UtdGl0bGUiPnt2ZW51ZXNbYWN0aXZlVmVudWVdPy5uYW1lfTwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InZlbnVlLWxpc3QiPgogICAgICAgICAgICB7dmVudWVzLm1hcCgodmVudWUsIGluZGV4KSA9PiAoCiAgICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgICAga2V5PXtgJHt2ZW51ZS5uYW1lfS0ke3ZlbnVlLmxvY2F0aW9ufWB9CiAgICAgICAgICAgICAgICB2YXJpYW50PSJ0b29sIgogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgdmVudWUtcm93ICR7YWN0aXZlVmVudWUgPT09IGluZGV4ID8gInNlbGVjdGVkIiA6ICIifWB9CiAgICAgICAgICAgICAgICBvbk1vdXNlRW50ZXI9eygpID0+IHNldEFjdGl2ZVZlbnVlKGluZGV4KX0KICAgICAgICAgICAgICAgIG9uRm9jdXM9eygpID0+IHNldEFjdGl2ZVZlbnVlKGluZGV4KX0KICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldEFjdGl2ZVZlbnVlKGluZGV4KX0KICAgICAgICAgICAgICAgIGFyaWEtcHJlc3NlZD17YWN0aXZlVmVudWUgPT09IGluZGV4fQogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idmVudWUtbnVtYmVyIj4we2luZGV4ICsgMX08L3NwYW4+CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InZlbnVlLW5hbWUiPgogICAgICAgICAgICAgICAgICB7dmVudWUubmFtZX0KICAgICAgICAgICAgICAgICAgPHNtYWxsPnt2ZW51ZS5sb2NhdGlvbn08L3NtYWxsPgogICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgICApKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CgogICAgICA8c2VjdGlvbiBpZD0iZXZlbnRzIiBjbGFzc05hbWU9InNlY3Rpb24gZXZlbnRzLXNlY3Rpb24iPgogICAgICAgIDxTZWN0aW9uTGFiZWwgbnVtYmVyPSIwNSI+TUFERSBGT1IgVEhFIE1PTUVOVDwvU2VjdGlvbkxhYmVsPgogICAgICAgIDxoMiBjbGFzc05hbWU9InJldmVhbCI+CiAgICAgICAgICBFVkVSWSBDUk9XRAogICAgICAgICAgPGJyIC8+CiAgICAgICAgICBIQVMgQSA8c3BhbiBjbGFzc05hbWU9InRleHQtcHJpbWFyeSI+UkhZVEhNLjwvc3Bhbj4KICAgICAgICA8L2gyPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJldmVudC1ncmlkIHJldmVhbCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZXZlbnQtbGlzdCI+CiAgICAgICAgICAgIHtldmVudHMubWFwKChldmVudCwgaW5kZXgpID0+ICgKICAgICAgICAgICAgICA8ZGl2CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2BldmVudC1pdGVtICR7YWN0aXZlRXZlbnQgPT09IGluZGV4ID8gInNlbGVjdGVkIiA6ICIifWB9CiAgICAgICAgICAgICAgICBrZXk9e2V2ZW50Lm5hbWV9CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgICAgICB2YXJpYW50PSJ0b29sIgogICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRBY3RpdmVFdmVudChpbmRleCl9CiAgICAgICAgICAgICAgICAgIGFyaWEtZXhwYW5kZWQ9e2FjdGl2ZUV2ZW50ID09PSBpbmRleH0KICAgICAgICAgICAgICAgICAgYXJpYS1jb250cm9scz17YGV2ZW50LWRlc2NyaXB0aW9uLSR7aW5kZXh9YH0KICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgPHNwYW4+MHtpbmRleCArIDF9PC9zcGFuPgogICAgICAgICAgICAgICAgICA8c3Ryb25nPntldmVudC5uYW1lfTwvc3Ryb25nPgogICAgICAgICAgICAgICAgICB7YWN0aXZlRXZlbnQgPT09IGluZGV4ID8gPFggLz4gOiA8UGx1cyAvPn0KICAgICAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgICAgICAge2FjdGl2ZUV2ZW50ID09PSBpbmRleCAmJiAoCiAgICAgICAgICAgICAgICAgIDxwIGlkPXtgZXZlbnQtZGVzY3JpcHRpb24tJHtpbmRleH1gfT57ZXZlbnQuZGVzY3JpcHRpb259PC9wPgogICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgKSl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJldmVudC1mZWF0dXJlIj4KICAgICAgICAgICAgPGltZwogICAgICAgICAgICAgIHNyYz17YWN0aXZlRXZlbnQgPT09IDMgfHwgYWN0aXZlRXZlbnQgPT09IDQgPyBtZWRpYS5kZWNrcyA6IG1lZGlhLmNyb3dkfQogICAgICAgICAgICAgIGFsdD17YENvbmNlcHQgaW1hZ2UgZm9yICR7c2VsZWN0ZWRFdmVudD8ubmFtZSA/PyAiZXZlbnRzIn0sIG5vdCBhbiBhY3R1YWwgREogTUFOQUwgcGVyZm9ybWFuY2VgfQogICAgICAgICAgICAgIGxvYWRpbmc9ImxhenkiCiAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJldmVudC1mZWF0dXJlLWNvbnRlbnQiPgogICAgICAgICAgICAgIDxzcGFuPllPVVIgTklHSFQuIFlPVVIgU09VTkQuPC9zcGFuPgogICAgICAgICAgICAgIDxoMz57c2VsZWN0ZWRFdmVudD8ubmFtZX08L2gzPgogICAgICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0iYm9va2luZyIgYXNDaGlsZD4KICAgICAgICAgICAgICAgIDxhIGhyZWY9IiNjb250YWN0Ij4KICAgICAgICAgICAgICAgICAgTGV04oCZcyBtYWtlIGl0IGhhcHBlbiA8QXJyb3dVcFJpZ2h0IC8+CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImV2ZW50LWltYWdlLWNyZWRpdCI+Q09OQ0VQVCBJTUFHRTwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CgogICAgICA8c2VjdGlvbiBpZD0iZ2FsbGVyeSIgY2xhc3NOYW1lPSJzZWN0aW9uIGdhbGxlcnktc2VjdGlvbiI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNlY3Rpb24tdG9wIj4KICAgICAgICAgIDxTZWN0aW9uTGFiZWwgbnVtYmVyPSIwNiI+VklTVUFMIEVYUEVSSUVOQ0U8L1NlY3Rpb25MYWJlbD4KICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ic21hbGwtbm90ZSI+QSBHTElNUFNFIE9GIFRIRSBFTkVSR1k8L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGgyIGNsYXNzTmFtZT0icmV2ZWFsIj4KICAgICAgICAgIEZFRUwgVEhFIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5Ij5NT01FTlQuPC9zcGFuPgogICAgICAgIDwvaDI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImdhbGxlcnktZ3JpZCByZXZlYWwiPgogICAgICAgICAge2dhbGxlcnkubWFwKChpbWFnZSwgaW5kZXgpID0+ICgKICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgIHZhcmlhbnQ9InRvb2wiCiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgZ2FsbGVyeS1waG90byBnYWxsZXJ5LXBob3RvLSR7aW5kZXh9YH0KICAgICAgICAgICAgICBrZXk9e2ltYWdlLnRpdGxlfQogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldEltYWdlSW5kZXgoaW5kZXgpfQogICAgICAgICAgICAgIGFyaWEtbGFiZWw9e2BPcGVuICR7aW1hZ2UudGl0bGV9IGltYWdlYH0KICAgICAgICAgICAgPgogICAgICAgICAgICAgIDxpbWcgc3JjPXtpbWFnZS5zcmN9IGFsdD17aW1hZ2UuYWx0fSBsb2FkaW5nPSJsYXp5IiAvPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZ2FsbGVyeS1waG90by10aXRsZSI+CiAgICAgICAgICAgICAgICB7aW1hZ2UudGl0bGV9CiAgICAgICAgICAgICAgICA8QXJyb3dVcFJpZ2h0IC8+CiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZ2FsbGVyeS1pbmRleCI+MHtpbmRleCArIDF9PC9zcGFuPgogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICkpfQogICAgICAgIDwvZGl2PgogICAgICAgIDxwIGNsYXNzTmFtZT0iZ2FsbGVyeS1jcmVkaXQiPgogICAgICAgICAgQ29uY2VwdCBpbWFnZXJ5LiBPcmlnaW5hbCBESiBNQU5BTCBwaG90b2dyYXBocyBjb21pbmcgc29vbi4KICAgICAgICA8L3A+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIDxzZWN0aW9uIGlkPSJjb250YWN0IiBjbGFzc05hbWU9InNlY3Rpb24gY29udGFjdC1zZWN0aW9uIj4KICAgICAgICA8U2VjdGlvbkxhYmVsIG51bWJlcj0iMDciPkxFVOKAmVMgQ09OTkVDVDwvU2VjdGlvbkxhYmVsPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJjb250YWN0LWhlYWRpbmcgcmV2ZWFsIj4KICAgICAgICAgIDxoMj4KICAgICAgICAgICAgTEVU4oCZUyBNQUtFCiAgICAgICAgICAgIDxiciAvPgogICAgICAgICAgICBUSEUgTklHSFQKICAgICAgICAgICAgPGJyIC8+CiAgICAgICAgICAgIDxzcGFuPlVORk9SR0VUVEFCTEUuPC9zcGFuPgogICAgICAgICAgPC9oMj4KICAgICAgICAgIDxCdXR0b24KICAgICAgICAgICAgdmFyaWFudD0idG9vbCIKICAgICAgICAgICAgY2xhc3NOYW1lPSJjb250YWN0LWNpcmNsZSIKICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0Qm9va2luZ09wZW4odHJ1ZSl9CiAgICAgICAgICAgIGFyaWEtbGFiZWw9IkRpc2N1c3MgYSBib29raW5nIgogICAgICAgICAgPgogICAgICAgICAgICA8QXJyb3dVcFJpZ2h0IC8+CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iY29udGFjdC1ib3R0b20iPgogICAgICAgICAgPHA+CiAgICAgICAgICAgIEdvdCBhIGRhdGUgaW4gbWluZD8KICAgICAgICAgICAgPGJyIC8+CiAgICAgICAgICAgIExldOKAmXMgZmluZCB5b3VyIHNvdW5kLgogICAgICAgICAgPC9wPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImNvbnRhY3QtbGlua3MiPgogICAgICAgICAgICB7YXJ0aXN0LnBob25lID8gKAogICAgICAgICAgICAgIDxhIGhyZWY9e2B0ZWw6JHthcnRpc3QucGhvbmUucmVwbGFjZSgvXHMvZywgIiIpfWB9PgogICAgICAgICAgICAgICAgPFBob25lIC8+CiAgICAgICAgICAgICAgICB7YXJ0aXN0LnBob25lfQogICAgICAgICAgICAgICAgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICA8c3Bhbj4KICAgICAgICAgICAgICAgIDxQaG9uZSAvPgogICAgICAgICAgICAgICAgUGhvbmUg4oCUIGRldGFpbHMgY29taW5nIHNvb24KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICl9CiAgICAgICAgICAgIHthcnRpc3QuZW1haWwgPyAoCiAgICAgICAgICAgICAgPGEgaHJlZj17YG1haWx0bzoke2FydGlzdC5lbWFpbH1gfT4KICAgICAgICAgICAgICAgIDxNYWlsIC8+CiAgICAgICAgICAgICAgICB7YXJ0aXN0LmVtYWlsfQogICAgICAgICAgICAgICAgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICA8c3Bhbj4KICAgICAgICAgICAgICAgIDxNYWlsIC8+CiAgICAgICAgICAgICAgICBHbWFpbCDigJQgZGV0YWlscyBjb21pbmcgc29vbgogICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgKX0KICAgICAgICAgICAge2FydGlzdC5pbnN0YWdyYW0gPyAoCiAgICAgICAgICAgICAgPGEgaHJlZj17YXJ0aXN0Lmluc3RhZ3JhbX0gdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciI+CiAgICAgICAgICAgICAgICA8SW5zdGFncmFtIC8+CiAgICAgICAgICAgICAgICBJbnN0YWdyYW0KICAgICAgICAgICAgICAgIDxBcnJvd1VwUmlnaHQgLz4KICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgPHNwYW4+CiAgICAgICAgICAgICAgICA8SW5zdGFncmFtIC8+CiAgICAgICAgICAgICAgICBJbnN0YWdyYW0g4oCUIHByb2ZpbGUgY29taW5nIHNvb24KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0iZWRpdG9yaWFsIiBvbkNsaWNrPXsoKSA9PiBzZXRCb29raW5nT3Blbih0cnVlKX0+CiAgICAgICAgICAgIEJvb2sgREogTUFOQUwgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIDxmb290ZXIgY2xhc3NOYW1lPSJzaXRlLWZvb3RlciI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZvb3Rlci10b3AiPgogICAgICAgICAgPGEgY2xhc3NOYW1lPSJ3b3JkbWFyayBmb290ZXItd29yZG1hcmsiIGhyZWY9IiNob21lIj4KICAgICAgICAgICAgREogTUFOQUw8c3BhbiBjbGFzc05hbWU9ImJyYW5kLWRvdCI+Ljwvc3Bhbj4KICAgICAgICAgIDwvYT4KICAgICAgICAgIDxzcGFuPk1VU0lDLiBFTkVSR1kuIElERU5USVRZLjwvc3Bhbj4KICAgICAgICAgIDxhIGNsYXNzTmFtZT0iYmFjay10b3AiIGhyZWY9IiNob21lIj4KICAgICAgICAgICAgQkFDSyBUTyBUT1AgPEFycm93VXAgLz4KICAgICAgICAgIDwvYT4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZm9vdGVyLWJvdHRvbSI+CiAgICAgICAgICA8c3Bhbj7CqSB7bmV3IERhdGUoKS5nZXRVVENGdWxsWWVhcigpfSBESiBNQU5BTC4gQUxMIFJJR0hUUyBSRVNFUlZFRC48L3NwYW4+CiAgICAgICAgICA8bmF2IGFyaWEtbGFiZWw9IkZvb3RlciBuYXZpZ2F0aW9uIj4KICAgICAgICAgICAge25hdmlnYXRpb24KICAgICAgICAgICAgICAuZmlsdGVyKChpdGVtKSA9PiBpdGVtLmlkICE9PSAiaG9tZSIpCiAgICAgICAgICAgICAgLm1hcCgoaXRlbSkgPT4gKAogICAgICAgICAgICAgICAgPGEga2V5PXtpdGVtLmlkfSBocmVmPXtgIyR7aXRlbS5pZH1gfT4KICAgICAgICAgICAgICAgICAge2l0ZW0ubGFiZWx9CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgIHthcnRpc3QuaW5zdGFncmFtICYmICgKICAgICAgICAgICAgICA8YSBocmVmPXthcnRpc3QuaW5zdGFncmFtfSB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciBub3JlZmVycmVyIj4KICAgICAgICAgICAgICAgIEluc3RhZ3JhbQogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgKX0KICAgICAgICAgIDwvbmF2PgogICAgICAgICAgPHNwYW4+QlVJTFQgRk9SIFRIRSBCRUFULjwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9mb290ZXI+CgogICAgICA8RGlhbG9nIG9wZW49e21lbnVPcGVufSBvbk9wZW5DaGFuZ2U9e3NldE1lbnVPcGVufT4KICAgICAgICA8RGlhbG9nQ29udGVudCBjbGFzc05hbWU9Im1vYmlsZS1tZW51Ij4KICAgICAgICAgIDxEaWFsb2dUaXRsZSBjbGFzc05hbWU9IndvcmRtYXJrIj4KICAgICAgICAgICAgREogTUFOQUw8c3BhbiBjbGFzc05hbWU9ImJyYW5kLWRvdCI+Ljwvc3Bhbj4KICAgICAgICAgIDwvRGlhbG9nVGl0bGU+CiAgICAgICAgICA8RGlhbG9nRGVzY3JpcHRpb24gY2xhc3NOYW1lPSJzci1vbmx5Ij5XZWJzaXRlIG5hdmlnYXRpb248L0RpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgICAgPG5hdiBhcmlhLWxhYmVsPSJNb2JpbGUgbmF2aWdhdGlvbiI+CiAgICAgICAgICAgIHtuYXZpZ2F0aW9uLm1hcCgoaXRlbSwgaW5kZXgpID0+ICgKICAgICAgICAgICAgICA8YSBrZXk9e2l0ZW0uaWR9IGhyZWY9e2AjJHtpdGVtLmlkfWB9IG9uQ2xpY2s9eygpID0+IHNldE1lbnVPcGVuKGZhbHNlKX0+CiAgICAgICAgICAgICAgICA8c3Bhbj4we2luZGV4ICsgMX08L3NwYW4+CiAgICAgICAgICAgICAgICB7aXRlbS5sYWJlbH0KICAgICAgICAgICAgICAgIDxBcnJvd1VwUmlnaHQgLz4KICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9uYXY+CiAgICAgICAgICA8QnV0dG9uIHZhcmlhbnQ9ImJvb2tpbmciIGFzQ2hpbGQ+CiAgICAgICAgICAgIDxhIGhyZWY9IiNjb250YWN0IiBvbkNsaWNrPXsoKSA9PiBzZXRNZW51T3BlbihmYWxzZSl9PgogICAgICAgICAgICAgIEJvb2tpbmcgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICA8L2E+CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICA8L0RpYWxvZ0NvbnRlbnQ+CiAgICAgIDwvRGlhbG9nPgogICAgICA8RGlhbG9nCiAgICAgICAgb3Blbj17aW1hZ2VJbmRleCAhPT0gbnVsbH0KICAgICAgICBvbk9wZW5DaGFuZ2U9eyhvcGVuKSA9PiB7CiAgICAgICAgICBpZiAoIW9wZW4pIHNldEltYWdlSW5kZXgobnVsbCk7CiAgICAgICAgfX0KICAgICAgPgogICAgICAgIDxEaWFsb2dDb250ZW50CiAgICAgICAgICBjbGFzc05hbWU9ImdhbGxlcnktZGlhbG9nIgogICAgICAgICAgb25LZXlEb3duPXsoZXZlbnQpID0+IHsKICAgICAgICAgICAgaWYgKGV2ZW50LmtleSA9PT0gIkFycm93UmlnaHQiKSBjaGFuZ2VJbWFnZSgxKTsKICAgICAgICAgICAgaWYgKGV2ZW50LmtleSA9PT0gIkFycm93TGVmdCIpIGNoYW5nZUltYWdlKC0xKTsKICAgICAgICAgIH19CiAgICAgICAgPgogICAgICAgICAgPERpYWxvZ1RpdGxlPntzZWxlY3RlZEltYWdlPy50aXRsZX08L0RpYWxvZ1RpdGxlPgogICAgICAgICAgPERpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgICAgICBDb25jZXB0IGltYWdlcnkg4oCUIG5vdCBhbiBhY3R1YWwgREogTUFOQUwgcGVyZm9ybWFuY2UuCiAgICAgICAgICA8L0RpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgICAge3NlbGVjdGVkSW1hZ2UgJiYgPGltZyBzcmM9e3NlbGVjdGVkSW1hZ2Uuc3JjfSBhbHQ9e3NlbGVjdGVkSW1hZ2UuYWx0fSAvPn0KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJnYWxsZXJ5LWNvbnRyb2xzIj4KICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgIHZhcmlhbnQ9ImVkaXRvcmlhbCIKICAgICAgICAgICAgICBzaXplPSJpY29uIgogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGNoYW5nZUltYWdlKC0xKX0KICAgICAgICAgICAgICBhcmlhLWxhYmVsPSJQcmV2aW91cyBpbWFnZSIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIDxDaGV2cm9uTGVmdCAvPgogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICAgPHNwYW4+CiAgICAgICAgICAgICAgeyhpbWFnZUluZGV4ID8/IDApICsgMX0gLyB7Z2FsbGVyeS5sZW5ndGh9CiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgIHZhcmlhbnQ9ImVkaXRvcmlhbCIKICAgICAgICAgICAgICBzaXplPSJpY29uIgogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGNoYW5nZUltYWdlKDEpfQogICAgICAgICAgICAgIGFyaWEtbGFiZWw9Ik5leHQgaW1hZ2UiCiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8Q2hldnJvblJpZ2h0IC8+CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9EaWFsb2dDb250ZW50PgogICAgICA8L0RpYWxvZz4KICAgICAgPERpYWxvZyBvcGVuPXtib29raW5nT3Blbn0gb25PcGVuQ2hhbmdlPXtzZXRCb29raW5nT3Blbn0+CiAgICAgICAgPERpYWxvZ0NvbnRlbnQgY2xhc3NOYW1lPSJib29raW5nLWRpYWxvZyI+CiAgICAgICAgICA8U2VjdGlvbkxhYmVsIG51bWJlcj0iMDciPkJPT0tJTkc8L1NlY3Rpb25MYWJlbD4KICAgICAgICAgIDxEaWFsb2dUaXRsZT4KICAgICAgICAgICAgWU9VUiBOSUdIVC4KICAgICAgICAgICAgPGJyIC8+CiAgICAgICAgICAgIFlPVVIgU09VTkQuCiAgICAgICAgICA8L0RpYWxvZ1RpdGxlPgogICAgICAgICAgPERpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgICAgICB7YXJ0aXN0LmVtYWlsCiAgICAgICAgICAgICAgPyAiR2V0IGluIHRvdWNoIHdpdGggeW91ciBldmVudCBkYXRlLCBsb2NhdGlvbiBhbmQgZm9ybWF0LiBMZXTigJlzIG1ha2UgaXQgdW5mb3JnZXR0YWJsZS4iCiAgICAgICAgICAgICAgOiAiRGlyZWN0IGJvb2tpbmcgZGV0YWlscyBhcmUgY29taW5nIHNvb24uIFBsZWFzZSBjaGVjayBiYWNrIHRvIGNvbnRhY3QgREogTUFOQUwgYWJvdXQgeW91ciBldmVudC4ifQogICAgICAgICAgPC9EaWFsb2dEZXNjcmlwdGlvbj4KICAgICAgICAgIHthcnRpc3QuZW1haWwgJiYgKAogICAgICAgICAgICA8QnV0dG9uIHZhcmlhbnQ9ImJvb2tpbmciIGFzQ2hpbGQ+CiAgICAgICAgICAgICAgPGEKICAgICAgICAgICAgICAgIGhyZWY9e2BtYWlsdG86JHthcnRpc3QuZW1haWx9P3N1YmplY3Q9JHtlbmNvZGVVUklDb21wb25lbnQoIkRKIE1BTkFMIGJvb2tpbmcgZW5xdWlyeSIpfWB9CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgRW1haWwgREogTUFOQUwgPEFycm93VXBSaWdodCAvPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICApfQogICAgICAgICAge2FydGlzdC5waG9uZSAmJiAoCiAgICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0iZWRpdG9yaWFsIiBhc0NoaWxkPgogICAgICAgICAgICAgIDxhIGhyZWY9e2B0ZWw6JHthcnRpc3QucGhvbmUucmVwbGFjZSgvXHMvZywgIiIpfWB9PgogICAgICAgICAgICAgICAgQ2FsbCBmb3IgYSBib29raW5nIDxQaG9uZSAvPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICApfQogICAgICAgIDwvRGlhbG9nQ29udGVudD4KICAgICAgPC9EaWFsb2c+CiAgICA8L21haW4+CiAgKTsKfQo=
+import { createFileRoute } from "@tanstack/react-router";
+import {
+  ArrowDown,
+  ArrowUp,
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+  Instagram,
+  Mail,
+  Menu,
+  Phone,
+  Plus,
+  X,
+  Disc3,
+} from "lucide-react";
+import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { artist, events, genres, navigation, venues } from "@/lib/artist-content";
+import { gallery, media } from "@/lib/artist-media";
+
+export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "DJ MANAL — Beyond the Beat | Open Format DJ" },
+      {
+        name: "description",
+        content:
+          "Explore DJ MANAL’s world of open-format sound. Bollywood, house, techno and beyond, for club nights, weddings and unforgettable events.",
+      },
+      { property: "og:title", content: "DJ MANAL — Beyond the Beat" },
+      {
+        property: "og:description",
+        content:
+          "One artist. Endless sounds. Discover the experience and book DJ MANAL for your next event.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: Index,
+});
+
+function SectionLabel({ number, children }: { number: string; children: React.ReactNode }) {
+  return (
+    <div className="section-label">
+      <span className="label-dot" />
+      {number} / {children}
+    </div>
+  );
+}
+
+function Index() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeGenre, setActiveGenre] = useState("Bollywood");
+  const [activeEvent, setActiveEvent] = useState(0);
+  const [activeVenue, setActiveVenue] = useState(0);
+  const [imageIndex, setImageIndex] = useState<number | null>(null);
+  const [bookingOpen, setBookingOpen] = useState(false);
+  const selectedImage = imageIndex === null ? undefined : gallery[imageIndex];
+  const selectedEvent = events[activeEvent];
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 },
+    );
+    document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, []);
+
+  function changeImage(direction: number) {
+    setImageIndex((current) =>
+      current === null ? 0 : (current + direction + gallery.length) % gallery.length,
+    );
+  }
+
+  return (
+    <main>
+      <header className="site-header">
+        <a href="#home" className="wordmark" aria-label="DJ MANAL home">
+          DJ MANAL<span className="brand-dot">.</span>
+        </a>
+        <nav className="desktop-nav" aria-label="Main navigation">
+          {navigation.map((item) => (
+            <a key={item.id} href={`#${item.id}`}>
+              {item.label}
+            </a>
+          ))}
+        </nav>
+        <div className="header-actions">
+          <Button variant="booking" asChild className="header-booking">
+            <a href="#contact">
+              Booking <ArrowUpRight />
+            </a>
+          </Button>
+          <Button
+            variant="tool"
+            size="icon"
+            className="mobile-menu-trigger"
+            aria-label="Open menu"
+            onClick={() => setMenuOpen(true)}
+          >
+            <Menu />
+          </Button>
+        </div>
+      </header>
+
+      <section id="home" className="hero">
+        <img
+          className="hero-image"
+          src={media.performance}
+          alt="Concept concert image of an anonymous DJ facing an orange-lit crowd; not DJ MANAL"
+          fetchPriority="high"
+        />
+        <div className="hero-shade" />
+        <div className="hero-topline">
+          <span>
+            <span className="label-dot" /> OPEN FORMAT DJ
+          </span>
+          <span>MUSIC. ENERGY. EXPERIENCE.</span>
+        </div>
+        <div className="hero-title">
+          <h1>
+            BEYOND
+            <br />
+            <span className="beat-line">
+              THE BEAT<span className="title-period">.</span>
+            </span>
+          </h1>
+          <span className="hero-title-side">NO BOUNDARIES. JUST SOUND.</span>
+        </div>
+        <div className="hero-bottom">
+          <div className="hero-description">
+            <span className="hero-artist">DJ MANAL — OPEN FORMAT DJ.</span>
+            <p>
+              Creating unforgettable musical experiences
+              <br className="desktop-break" /> through rhythm, energy, and sound.
+            </p>
+          </div>
+          <div className="hero-ctas">
+            <Button variant="booking" asChild>
+              <a href="#about">
+                Explore the experience <ArrowUpRight />
+              </a>
+            </Button>
+            <Button variant="editorial" asChild>
+              <a href="#contact">
+                Book DJ MANAL <ArrowUpRight />
+              </a>
+            </Button>
+          </div>
+        </div>
+        <div className="hero-foot">
+          <a href="#about">
+            <ArrowDown size={14} /> SCROLL TO DISCOVER
+          </a>
+          <span>CONCEPT VISUAL / NOT AN ARTIST PHOTOGRAPH</span>
+          <span>01 — 08</span>
+        </div>
+      </section>
+
+      <div className="sound-strip" aria-hidden="true">
+        <div>
+          <span>BOLLYWOOD</span>
+          <Plus />
+          <span>HOUSE</span>
+          <Plus />
+          <span>HIP-HOP</span>
+          <Plus />
+          <span>TECHNO</span>
+          <Plus />
+          <span>PUNJABI</span>
+          <Plus />
+          <span>EDM</span>
+          <Plus />
+          <span>RETRO</span>
+          <Plus />
+        </div>
+      </div>
+
+      <section id="about" className="section about-section">
+        <SectionLabel number="02">THE ARTIST</SectionLabel>
+        <div className="about-grid reveal">
+          <div className="about-image-wrap">
+            <img
+              src={media.decks}
+              alt="Concept photograph of hands mixing on DJ decks"
+              loading="lazy"
+            />
+            <span className="photo-caption">IN THE MIX / CONCEPT IMAGE</span>
+            <div className="image-corner">
+              M<span>↗</span>
+            </div>
+          </div>
+          <div className="about-copy">
+            <h2>
+              THE ARTIST
+              <br />
+              BEHIND
+              <br />
+              <span className="text-primary">THE SOUND.</span>
+            </h2>
+            <p className="lead-copy">Different sounds. One unmistakable energy.</p>
+            <p>
+              DJ MANAL brings an open-format approach to every room — connecting genres, reading the
+              crowd, and finding the rhythm that brings everyone together.
+            </p>
+            <p>
+              From Bollywood anthems to underground electronic sounds, every set moves with the
+              moment. No boundaries. No single lane. Just a connection between music and people.
+            </p>
+            <a className="text-link" href="#genres">
+              DISCOVER THE SOUND <ArrowUpRight size={17} />
+            </a>
+            <div className="about-signature">
+              DJ MANAL<span>OPEN FORMAT. FULL ENERGY.</span>
+              <Disc3 />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="genres" className="section genres-section">
+        <div className="section-top">
+          <SectionLabel number="03">THE SOUND</SectionLabel>
+          <span className="small-note">NO SINGLE GENRE. NO LIMITS.</span>
+        </div>
+        <h2 className="reveal">
+          ONE ARTIST.
+          <br />
+          <span className="text-primary">ENDLESS SOUNDS.</span>
+        </h2>
+        <div className="genre-stage reveal">
+          <div className="genre-list">
+            {genres.map((genre, index) => (
+              <Button
+                variant="tool"
+                key={genre}
+                className={`genre-item ${activeGenre === genre ? "selected" : ""}`}
+                onMouseEnter={() => setActiveGenre(genre)}
+                onFocus={() => setActiveGenre(genre)}
+                onClick={() => setActiveGenre(genre)}
+                aria-pressed={activeGenre === genre}
+              >
+                <sup>{String(index + 1).padStart(2, "0")}</sup>
+                {genre}
+                <ArrowUpRight />
+              </Button>
+            ))}
+          </div>
+          <div className="genre-visual" aria-hidden="true">
+            <div className="record">
+              <div className="record-label">
+                <Disc3 />
+                <span>DJ MANAL</span>
+                <strong>{activeGenre}</strong>
+                <small>OPEN FORMAT SELECTS</small>
+              </div>
+            </div>
+            <span className="record-caption">THE SOUND HAS NO BORDERS.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" className="section experience-section">
+        <SectionLabel number="04">VENUE EXPERIENCE</SectionLabel>
+        <div className="experience-heading reveal">
+          <h2>
+            THE PLACES.
+            <br />
+            THE ENERGY.
+            <br />
+            <span className="text-primary">THE MEMORIES.</span>
+          </h2>
+          <p>
+            Different rooms.
+            <br />
+            The same love for the music.
+          </p>
+        </div>
+        <div className="venue-grid reveal">
+          <div className="venue-image">
+            <img
+              src={activeVenue % 2 === 0 ? media.crowd : media.performance}
+              alt="Nightlife concept image, not a photograph of the listed venue"
+              loading="lazy"
+            />
+            <span className="photo-caption">NIGHTLIFE CONCEPT / NOT VENUE PHOTOGRAPHY</span>
+            <span className="venue-image-title">{venues[activeVenue]?.name}</span>
+          </div>
+          <div className="venue-list">
+            {venues.map((venue, index) => (
+              <Button
+                key={`${venue.name}-${venue.location}`}
+                variant="tool"
+                className={`venue-row ${activeVenue === index ? "selected" : ""}`}
+                onMouseEnter={() => setActiveVenue(index)}
+                onFocus={() => setActiveVenue(index)}
+                onClick={() => setActiveVenue(index)}
+                aria-pressed={activeVenue === index}
+              >
+                <span className="venue-number">0{index + 1}</span>
+                <span className="venue-name">
+                  {venue.name}
+                  <small>{venue.location}</small>
+                </span>
+                <ArrowUpRight />
+              </Button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="events" className="section events-section">
+        <SectionLabel number="05">MADE FOR THE MOMENT</SectionLabel>
+        <h2 className="reveal">
+          EVERY CROWD
+          <br />
+          HAS A <span className="text-primary">RHYTHM.</span>
+        </h2>
+        <div className="event-grid reveal">
+          <div className="event-list">
+            {events.map((event, index) => (
+              <div
+                className={`event-item ${activeEvent === index ? "selected" : ""}`}
+                key={event.name}
+              >
+                <Button
+                  variant="tool"
+                  onClick={() => setActiveEvent(index)}
+                  aria-expanded={activeEvent === index}
+                  aria-controls={`event-description-${index}`}
+                >
+                  <span>0{index + 1}</span>
+                  <strong>{event.name}</strong>
+                  {activeEvent === index ? <X /> : <Plus />}
+                </Button>
+                {activeEvent === index && (
+                  <p id={`event-description-${index}`}>{event.description}</p>
+                )}
+              </div>
+            ))}
+          </div>
+          <div className="event-feature">
+            <img
+              src={activeEvent === 3 || activeEvent === 4 ? media.decks : media.crowd}
+              alt={`Concept image for ${selectedEvent?.name ?? "events"}, not an actual DJ MANAL performance`}
+              loading="lazy"
+            />
+            <div className="event-feature-content">
+              <span>YOUR NIGHT. YOUR SOUND.</span>
+              <h3>{selectedEvent?.name}</h3>
+              <Button variant="booking" asChild>
+                <a href="#contact">
+                  Let’s make it happen <ArrowUpRight />
+                </a>
+              </Button>
+            </div>
+            <span className="event-image-credit">CONCEPT IMAGE</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" className="section gallery-section">
+        <div className="section-top">
+          <SectionLabel number="06">VISUAL EXPERIENCE</SectionLabel>
+          <span className="small-note">A GLIMPSE OF THE ENERGY</span>
+        </div>
+        <h2 className="reveal">
+          FEEL THE <span className="text-primary">MOMENT.</span>
+        </h2>
+        <div className="gallery-grid reveal">
+          {gallery.map((image, index) => (
+            <Button
+              variant="tool"
+              className={`gallery-photo gallery-photo-${index}`}
+              key={image.title}
+              onClick={() => setImageIndex(index)}
+              aria-label={`Open ${image.title} image`}
+            >
+              <img src={image.src} alt={image.alt} loading="lazy" />
+              <span className="gallery-photo-title">
+                {image.title}
+                <ArrowUpRight />
+              </span>
+              <span className="gallery-index">0{index + 1}</span>
+            </Button>
+          ))}
+        </div>
+        <p className="gallery-credit">
+          Concept imagery. Original DJ MANAL photographs coming soon.
+        </p>
+      </section>
+
+      <section id="contact" className="section contact-section">
+        <SectionLabel number="07">LET’S CONNECT</SectionLabel>
+        <div className="contact-heading reveal">
+          <h2>
+            LET’S MAKE
+            <br />
+            THE NIGHT
+            <br />
+            <span>UNFORGETTABLE.</span>
+          </h2>
+          <Button
+            variant="tool"
+            className="contact-circle"
+            onClick={() => setBookingOpen(true)}
+            aria-label="Discuss a booking"
+          >
+            <ArrowUpRight />
+          </Button>
+        </div>
+        <div className="contact-bottom">
+          <p>
+            Got a date in mind?
+            <br />
+            Let’s find your sound.
+          </p>
+          <div className="contact-links">
+            {artist.phone ? (
+              <a href={`tel:${artist.phone.replace(/\s/g, "")}`}>
+                <Phone />
+                {artist.phone}
+                <ArrowUpRight />
+              </a>
+            ) : (
+              <span>
+                <Phone />
+                Phone — details coming soon
+              </span>
+            )}
+            {artist.email ? (
+              <a href={`mailto:${artist.email}`}>
+                <Mail />
+                {artist.email}
+                <ArrowUpRight />
+              </a>
+            ) : (
+              <span>
+                <Mail />
+                Gmail — details coming soon
+              </span>
+            )}
+            {artist.instagram ? (
+              <a href={artist.instagram} target="_blank" rel="noopener noreferrer">
+                <Instagram />
+                Instagram
+                <ArrowUpRight />
+              </a>
+            ) : (
+              <span>
+                <Instagram />
+                Instagram — profile coming soon
+              </span>
+            )}
+          </div>
+          <Button variant="editorial" onClick={() => setBookingOpen(true)}>
+            Book DJ MANAL <ArrowUpRight />
+          </Button>
+        </div>
+      </section>
+
+      <footer className="site-footer">
+        <div className="footer-top">
+          <a className="wordmark footer-wordmark" href="#home">
+            DJ MANAL<span className="brand-dot">.</span>
+          </a>
+          <span>MUSIC. ENERGY. IDENTITY.</span>
+          <a className="back-top" href="#home">
+            BACK TO TOP <ArrowUp />
+          </a>
+        </div>
+        <div className="footer-bottom">
+          <span>© {new Date().getUTCFullYear()} DJ MANAL. ALL RIGHTS RESERVED.</span>
+          <nav aria-label="Footer navigation">
+            {navigation
+              .filter((item) => item.id !== "home")
+              .map((item) => (
+                <a key={item.id} href={`#${item.id}`}>
+                  {item.label}
+                </a>
+              ))}
+            {artist.instagram && (
+              <a href={artist.instagram} target="_blank" rel="noopener noreferrer">
+                Instagram
+              </a>
+            )}
+          </nav>
+          <span>BUILT FOR THE BEAT.</span>
+        </div>
+      </footer>
+
+      <Dialog open={menuOpen} onOpenChange={setMenuOpen}>
+        <DialogContent className="mobile-menu">
+          <DialogTitle className="wordmark">
+            DJ MANAL<span className="brand-dot">.</span>
+          </DialogTitle>
+          <DialogDescription className="sr-only">Website navigation</DialogDescription>
+          <nav aria-label="Mobile navigation">
+            {navigation.map((item, index) => (
+              <a key={item.id} href={`#${item.id}`} onClick={() => setMenuOpen(false)}>
+                <span>0{index + 1}</span>
+                {item.label}
+                <ArrowUpRight />
+              </a>
+            ))}
+          </nav>
+          <Button variant="booking" asChild>
+            <a href="#contact" onClick={() => setMenuOpen(false)}>
+              Booking <ArrowUpRight />
+            </a>
+          </Button>
+        </DialogContent>
+      </Dialog>
+      <Dialog
+        open={imageIndex !== null}
+        onOpenChange={(open) => {
+          if (!open) setImageIndex(null);
+        }}
+      >
+        <DialogContent
+          className="gallery-dialog"
+          onKeyDown={(event) => {
+            if (event.key === "ArrowRight") changeImage(1);
+            if (event.key === "ArrowLeft") changeImage(-1);
+          }}
+        >
+          <DialogTitle>{selectedImage?.title}</DialogTitle>
+          <DialogDescription>
+            Concept imagery — not an actual DJ MANAL performance.
+          </DialogDescription>
+          {selectedImage && <img src={selectedImage.src} alt={selectedImage.alt} />}
+          <div className="gallery-controls">
+            <Button
+              variant="editorial"
+              size="icon"
+              onClick={() => changeImage(-1)}
+              aria-label="Previous image"
+            >
+              <ChevronLeft />
+            </Button>
+            <span>
+              {(imageIndex ?? 0) + 1} / {gallery.length}
+            </span>
+            <Button
+              variant="editorial"
+              size="icon"
+              onClick={() => changeImage(1)}
+              aria-label="Next image"
+            >
+              <ChevronRight />
+            </Button>
+          </div>
+        </DialogContent>
+      </Dialog>
+      <Dialog open={bookingOpen} onOpenChange={setBookingOpen}>
+        <DialogContent className="booking-dialog">
+          <SectionLabel number="07">BOOKING</SectionLabel>
+          <DialogTitle>
+            YOUR NIGHT.
+            <br />
+            YOUR SOUND.
+          </DialogTitle>
+          <DialogDescription>
+            {artist.email
+              ? "Get in touch with your event date, location and format. Let’s make it unforgettable."
+              : "Direct booking details are coming soon. Please check back to contact DJ MANAL about your event."}
+          </DialogDescription>
+          {artist.email && (
+            <Button variant="booking" asChild>
+              <a
+                href={`mailto:${artist.email}?subject=${encodeURIComponent("DJ MANAL booking enquiry")}`}
+              >
+                Email DJ MANAL <ArrowUpRight />
+              </a>
+            </Button>
+          )}
+          {artist.phone && (
+            <Button variant="editorial" asChild>
+              <a href={`tel:${artist.phone.replace(/\s/g, "")}`}>
+                Call for a booking <Phone />
+              </a>
+            </Button>
+          )}
+        </DialogContent>
+      </Dialog>
+    </main>
+  );
+}

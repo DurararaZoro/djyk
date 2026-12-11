@@ -1,1 +1,36 @@
-PCEtLSBMT1ZBQkxFOkJFR0lOIC0tPgo+IFshSU1QT1JUQU5UXQo+IFRoaXMgcHJvamVjdCBpcyBjb25uZWN0ZWQgdG8gW0xvdmFibGVdKGh0dHBzOi8vbG92YWJsZS5kZXYpLiBBdm9pZCByZXdyaXRpbmcKPiBwdWJsaXNoZWQgZ2l0IGhpc3Rvcnkg4oCUIGZvcmNlIHB1c2hpbmcsIG9yIHJlYmFzaW5nL2FtZW5kaW5nL3NxdWFzaGluZyBjb21taXRzCj4gdGhhdCBhcmUgYWxyZWFkeSBwdXNoZWQg4oCUIGFzIGl0IHJld3JpdGVzIGhpc3Rvcnkgb24gTG92YWJsZSdzIHNpZGUgYW5kIHRoZQo+IHVzZXIgd2lsbCBsaWtlbHkgbG9zZSB0aGVpciBwcm9qZWN0IGhpc3RvcnkuCj4KPiBDb21taXRzIHlvdSBwdXNoIHRvIHRoZSBjb25uZWN0ZWQgYnJhbmNoIHN5bmMgYmFjayB0byBMb3ZhYmxlIGFuZCBzaG93IHVwIGluCj4gdGhlIGVkaXRvciwgc28ga2VlcCB0aGUgYnJhbmNoIGluIGEgd29ya2luZyBzdGF0ZS4KCiMjIFdoYXQgTG92YWJsZSBtYW5hZ2VzCgpSdWxlcyBvdXRzaWRlIHRoaXMgYmxvY2sgYXJlIHRoZSBwcm9qZWN0J3Mgb3duLiBDaGFuZ2UgdGhlIHBpZWNlcyBiZWxvdyBpbgpMb3ZhYmxlLCBub3QgYnkgaGFuZC4gV2l0aCB0aGUgW0xvdmFibGUgTUNQXShodHRwczovL21jcC5sb3ZhYmxlLmRldikKY29ubmVjdGVkLCBgc2VuZF9tZXNzYWdlYCBhc2tzIExvdmFibGUgdG8gZG8gaXQ7IG90aGVyd2lzZSBhc2sgdGhlIHVzZXIgdG8KdXNlIHRoZSBlZGl0b3IuCgotICoqRGF0YWJhc2UuKiogRG8gbm90IGFkZCBvciBlZGl0IGBzdXBhYmFzZS9taWdyYXRpb25zL2Agb3IgYGRyaXp6bGUvYC4KICBBc2sgTG92YWJsZSB0byBjaGFuZ2UgdGhlIHNjaGVtYS4KLSAqKkdlbmVyYXRlZCBmaWxlcy4qKiBEbyBub3QgZWRpdCBhIGZpbGUgd2hvc2UgaGVhZGVyIHNheXMgaXQgaXMgYXV0b21hdGljYWxseQogIGdlbmVyYXRlZC4KLSAqKkFJIGdhdGV3YXkuKiogS2VlcCBtb2RlbCBjYWxscyBvbiBMb3ZhYmxlJ3MgZ2F0ZXdheSwgYW5kIGtlZXAKICBgTE9WQUJMRV9BUElfS0VZYCBvdXQgb2YgYnJvd3NlciBjb2RlLgotICoqQ29ubmVjdG9ycy4qKiBMb3ZhYmxlIHByb3ZpZGVzIG5hdGl2ZSBjb25uZWN0b3JzLiBgbGlzdF9jb25uZWN0b3JzYCBzaG93cwogIHdoaWNoIGFyZSBlbmFibGVkOyBgZ2V0X2Nvbm5lY3Rvcl9zZXR1cF91cmxgIG9ubHkgcmV0dXJucyB0aGUgZGFzaGJvYXJkIGxpbmsuIFdoZW4gYQogIGNvbm5lY3RvciBpcyBlbmFibGVkLCBjYWxscyBnbyB0aHJvdWdoIHRoZSBjb25uZWN0b3IgZ2F0ZXdheSBhbmQgbmVlZAogIGBMT1ZBQkxFX0FQSV9LRVlgLiBXaGVuIExvdmFibGUgZG9lcyBub3QgcHJvdmlkZSBvbmUsIHVzZXJzIGNhbiBicmluZyB0aGVpcgogIG93biBrZXkgYW5kIHN0b3JlIGl0IGluIFNlY3JldHMuCi0gKipTZWNyZXRzLioqIExvdmFibGUgbWFuYWdlcyB0aGVtLiBEbyBub3QgcHV0IHNlY3JldCB2YWx1ZXMgaW4gdGhlIHJlcG8uCjwhLS0gTE9WQUJMRTpFTkQgLS0+CgojIyBXZWJzaXRlIGFyY2hpdGVjdHVyZQotIEtlZXAgdGhlIGFydGlzdCB3ZWJzaXRlIGluIHRoZSBpbmRleCByb3V0ZSB3aXRoIHNlbWFudGljIHNlY3Rpb24gYW5jaG9ycywgYmVjYXVzZSBuYXZpZ2F0aW9uIGV4cGxvcmVzIG9uZSBjb250aW51b3VzIGVkaXRvcmlhbCBleHBlcmllbmNlLgotIEtlZXAgZWRpdGFibGUgYXJ0aXN0IGZhY3RzIGFuZCBtZWRpYSByZWZlcmVuY2VzIGluIHNlcGFyYXRlIGJyb3dzZXItc2FmZSBtb2R1bGVzLCBzbyBjbGllbnQgbWF0ZXJpYWxzIGNhbiBiZSByZXBsYWNlZCB3aXRob3V0IGNoYW5naW5nIHBhZ2Ugc3RydWN0dXJlLgotIFVzZSBDU1MgbW90aW9uIHdpdGggcmVkdWNlZC1tb3Rpb24gc3VwcG9ydCBhbmQgUmFkaXggZGlhbG9ncyBmb3Igb3ZlcmxheXMsIHRvIGtlZXAgYW5pbWF0aW9uIGxpZ2h0d2VpZ2h0IGFuZCBrZXlib2FyZCBpbnRlcmFjdGlvbnMgYWNjZXNzaWJsZS4K
+<!-- LOVABLE:BEGIN -->
+> [!IMPORTANT]
+> This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
+> published git history — force pushing, or rebasing/amending/squashing commits
+> that are already pushed — as it rewrites history on Lovable's side and the
+> user will likely lose their project history.
+>
+> Commits you push to the connected branch sync back to Lovable and show up in
+> the editor, so keep the branch in a working state.
+
+## What Lovable manages
+
+Rules outside this block are the project's own. Change the pieces below in
+Lovable, not by hand. With the [Lovable MCP](https://mcp.lovable.dev)
+connected, `send_message` asks Lovable to do it; otherwise ask the user to
+use the editor.
+
+- **Database.** Do not add or edit `supabase/migrations/` or `drizzle/`.
+  Ask Lovable to change the schema.
+- **Generated files.** Do not edit a file whose header says it is automatically
+  generated.
+- **AI gateway.** Keep model calls on Lovable's gateway, and keep
+  `LOVABLE_API_KEY` out of browser code.
+- **Connectors.** Lovable provides native connectors. `list_connectors` shows
+  which are enabled; `get_connector_setup_url` only returns the dashboard link. When a
+  connector is enabled, calls go through the connector gateway and need
+  `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
+  own key and store it in Secrets.
+- **Secrets.** Lovable manages them. Do not put secret values in the repo.
+<!-- LOVABLE:END -->
+
+## Website architecture
+- Use Nitro's Vercel preset for external builds and keep Lovable's managed sandbox override, so both hosting environments receive their native output.
+- Keep the artist website in the index route with semantic section anchors, because navigation explores one continuous editorial experience.
+- Keep editable artist facts and media references in separate browser-safe modules, so client materials can be replaced without changing page structure.
+- Use CSS motion with reduced-motion support and Radix dialogs for overlays, to keep animation lightweight and keyboard interactions accessible.

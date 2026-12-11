@@ -1,1 +1,54 @@
-Ly8gUmVwbGFjZSBlbXB0eSBjb250YWN0cyBvbmx5IHdoZW4gdmVyaWZpZWQgY2xpZW50IGRldGFpbHMgYXJyaXZlLgpleHBvcnQgY29uc3QgYXJ0aXN0ID0geyBuYW1lOiAiREogTUFOQUwiLCBwaG9uZTogIiIsIGVtYWlsOiAiIiwgaW5zdGFncmFtOiAiIiB9OwpleHBvcnQgY29uc3QgZ2VucmVzID0gWwogICJCb2xseXdvb2QiLAogICJDb21tZXJjaWFsIiwKICAiUHVuamFiaSIsCiAgIk1hcmF0aGkiLAogICJFRE0iLAogICJIb3VzZSIsCiAgIlRlY2hubyIsCiAgIkhpcC1Ib3AiLAogICJSJkIiLAogICJSZXRybyIsCl07CmV4cG9ydCBjb25zdCB2ZW51ZXMgPSBbCiAgeyBuYW1lOiAiRmlzY28gUG9vbHNpZGUiLCBsb2NhdGlvbjogIlBvb2xzaWRlIiB9LAogIHsgbmFtZTogIkFnZW50IEphY2siLCBsb2NhdGlvbjogIkJvcml2YWxpIiB9LAogIHsgbmFtZTogIlRpbWVzIFNxdWFyZSIsIGxvY2F0aW9uOiAiTWFsYWQiIH0sCiAgeyBuYW1lOiAiRmlzY28iLCBsb2NhdGlvbjogIkRhaGlzYXIiIH0sCl07CmV4cG9ydCBjb25zdCBldmVudHMgPSBbCiAgewogICAgbmFtZTogIkNsdWIgTmlnaHRzIiwKICAgIGRlc2NyaXB0aW9uOiAiTGF0ZS1uaWdodCBzZWxlY3Rpb25zLiBOb24tc3RvcCBlbmVyZ3kuIEEgc291bmQgdGhhdCBtb3ZlcyB3aXRoIHRoZSByb29tLiIsCiAgfSwKICB7CiAgICBuYW1lOiAiRmVzdGl2YWxzIiwKICAgIGRlc2NyaXB0aW9uOiAiQmlnLXN0YWdlIGVuZXJneSBhbmQgYSBnZW5yZS1zcGFubmluZyBzb3VuZHRyYWNrIGZvciBhIGNyb3dkIGluIG1vdGlvbi4iLAogIH0sCiAgewogICAgbmFtZTogIkNvbGxlZ2UgRXZlbnRzIiwKICAgIGRlc2NyaXB0aW9uOiAiQ2FtcHVzIGNlbGVicmF0aW9ucyBwb3dlcmVkIGJ5IGZhbWlsaWFyIGFudGhlbXMgYW5kIGZyZXNoIHNvdW5kcy4iLAogIH0sCiAgewogICAgbmFtZTogIldlZGRpbmdzIiwKICAgIGRlc2NyaXB0aW9uOiAiRnJvbSB0aGUgZmlyc3QgY2VsZWJyYXRpb24gdG8gdGhlIGZpbmFsIGRhbmNlLCBtdXNpYyBzaGFwZWQgYXJvdW5kIHlvdXIgc3RvcnkuIiwKICB9LAogIHsKICAgIG5hbWU6ICJDb3Jwb3JhdGUgRXZlbnRzIiwKICAgIGRlc2NyaXB0aW9uOiAiQSBjb25zaWRlcmVkIHNvdW5kdHJhY2sgdGhhdCBicmluZ3MgcGVvcGxlIHRvZ2V0aGVyLCB3aGF0ZXZlciB0aGUgb2NjYXNpb24uIiwKICB9LAogIHsKICAgIG5hbWU6ICJQcml2YXRlIEV2ZW50cyIsCiAgICBkZXNjcmlwdGlvbjogIllvdXIgcGVvcGxlLiBZb3VyIG9jY2FzaW9uLiBBIG11c2ljYWwgZXhwZXJpZW5jZSBtYWRlIGZvciB0aGUgbW9tZW50LiIsCiAgfSwKXTsKZXhwb3J0IGNvbnN0IG5hdmlnYXRpb24gPSBbCiAgeyBsYWJlbDogIkhvbWUiLCBpZDogImhvbWUiIH0sCiAgeyBsYWJlbDogIkFib3V0IiwgaWQ6ICJhYm91dCIgfSwKICB7IGxhYmVsOiAiR2VucmVzIiwgaWQ6ICJnZW5yZXMiIH0sCiAgeyBsYWJlbDogIkV4cGVyaWVuY2UiLCBpZDogImV4cGVyaWVuY2UiIH0sCiAgeyBsYWJlbDogIkV2ZW50cyIsIGlkOiAiZXZlbnRzIiB9LAogIHsgbGFiZWw6ICJDb250YWN0IiwgaWQ6ICJjb250YWN0IiB9LApdOwo=
+// Replace empty contacts only when verified client details arrive.
+export const artist = { name: "DJ MANAL", phone: "", email: "", instagram: "" };
+export const genres = [
+  "Bollywood",
+  "Commercial",
+  "Punjabi",
+  "Marathi",
+  "EDM",
+  "House",
+  "Techno",
+  "Hip-Hop",
+  "R&B",
+  "Retro",
+];
+export const venues = [
+  { name: "Fisco Poolside", location: "Poolside" },
+  { name: "Agent Jack", location: "Borivali" },
+  { name: "Times Square", location: "Malad" },
+  { name: "Fisco", location: "Dahisar" },
+];
+export const events = [
+  {
+    name: "Club Nights",
+    description: "Late-night selections. Non-stop energy. A sound that moves with the room.",
+  },
+  {
+    name: "Festivals",
+    description: "Big-stage energy and a genre-spanning soundtrack for a crowd in motion.",
+  },
+  {
+    name: "College Events",
+    description: "Campus celebrations powered by familiar anthems and fresh sounds.",
+  },
+  {
+    name: "Weddings",
+    description: "From the first celebration to the final dance, music shaped around your story.",
+  },
+  {
+    name: "Corporate Events",
+    description: "A considered soundtrack that brings people together, whatever the occasion.",
+  },
+  {
+    name: "Private Events",
+    description: "Your people. Your occasion. A musical experience made for the moment.",
+  },
+];
+export const navigation = [
+  { label: "Home", id: "home" },
+  { label: "About", id: "about" },
+  { label: "Genres", id: "genres" },
+  { label: "Experience", id: "experience" },
+  { label: "Events", id: "events" },
+  { label: "Contact", id: "contact" },
+];
